@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar</title>
+     <link rel="stylesheet" href="css/style.css">
+    <script src="js/storage.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/calendar.js" defer></script>
+    <script src="js/navbar.js" defer></script>
+
+</head>
+<body>
+     <!------Navabar----->
+    <div id = "navbar-container"></div>
+   <section class="calendar-page">
+    <div class="calendar-header">
+        <button id="prevMonth">&lt;</button>
+        <h2 id="monthYear"></h2>
+        <button id="nextMonth">&gt;</button>
+    </div>
+
+    <div class = "calendar-weekdays">
+        <div>Sun</div>
+        <div>Mon</div>
+        <div>Tue</div>
+        <div>Wed</div>
+        <div>Thu</div>
+        <div>Fri</div>
+        <div>Sat</div>
+    </div>
+
+    <div id="calendarGrid" class="calendar-grid"></div>
+    <div class="calendar-event-box" id="eventBox">
+        <h4 id="eventDateTitle"></h4>
+        <input type="text" id="eventInput" placeholder="Add event ...">
+        <button id="saveEventBtn">Save Event</button>
+        <ul id="eventList" class="event-list"></ul>
+        <div class="calendar-tasks-box" id="calendarTasksBox" style="display: none;">
+            <h4 id="tasksDateTitle"></h4>
+            <ul id="tasksList"></ul>
+        </div>
+    </div>
+    </section>
+    
+</body>
+</html>

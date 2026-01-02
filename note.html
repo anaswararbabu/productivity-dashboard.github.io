@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/storage.js" defer></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/notes.js " defer></script>
+    <script src="js/navbar.js" defer></script>
+</head>
+<body>
+    <!------Navabar----->
+    <div id = "navbar-container"></div>
+    
+    <section class="notes-page" id="notePage">
+        <h2>Add Notes</h2>
+        <div class="note-form">
+            <input type="text" id="noteTitle" placeholder="Title">
+            <textarea name="textarea" id="noteContent" placeholder="Write your note..."></textarea>
+            <input type="text" id="noteTags" placeholder="Tags(study,work,personal)">
+            <button id="addNoteBtn">Add Note</button>
+        </div>
+        <!--Search-->
+        <input type="text" id="searchInput" placeholder="Search Notes...">
+         <select id="tagFilter">
+                <option value="all">All</option>
+                <option value="study">Study</option>
+                <option value="work">Work</option>
+                <option value="personal">Personal</option>
+            </select>
+           
+        <!--Note List-->
+        <div id="notesList" class="notes-grid"></div>
+    </section>
+    
+</body>
+</html>

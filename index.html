@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+     <script src="js/storage.js" defer></script>
+    <script src="js/data.js" defer></script>
+     <script src="js/script.js" defer></script>
+     <script src="js/navbar.js" defer></script>
+</head>
+
+<body>
+    <!------Navabar----->
+    <div id = "navbar-container"></div>
+    <!----body-->
+    <section class="dashboard">
+        <div id="welcomeBox"></div>
+        <div class="progress-section">
+            <h3>Today's Progress</h3>
+            <div class="progress-bar">
+                <div class="progress-fill" id="taskProgressFill">
+                </div>
+            </div>
+                <p class="progress-text" id="taskProgressText"> 0% Completed</p>
+            
+        </div>
+        <div id="statsBox" class="stats-grid"></div>
+    </section>
+    <section class="motivation-section">
+        <p class="motivation-text"></p>
+        <span class="motivation-author"></span>
+    </section>
+</body>
+
+</html>

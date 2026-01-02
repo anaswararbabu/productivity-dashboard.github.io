@@ -1,0 +1,21 @@
+{
+    "user":{
+        "name":"Anaswara",
+        "themeColor":"#09b0f1",
+        "darkMode":false
+},
+"quotes":[
+    "The future depends on what you do today.~ Mahatma Gandhi",
+    "Discipline is the bridge between goals and accomplishment ~ Jim Rohn",
+    "Small steps every day lead to big results. ~ jk",
+    "Focus on progress, not perfection ~ jhjhj"
+],
+"notes":[],
+"tasks":[],
+"reminders":[],
+"stats":{
+    "totalNotes":0,
+    "pendingTasks":0,
+    "todayReminders":0
+}
+}
